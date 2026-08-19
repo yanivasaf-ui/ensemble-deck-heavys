@@ -1,0 +1,38 @@
+:root {
+  /* base neutrals */
+  --cream-50: #F1EAE0;
+  --cream-100: #EFE6D8;
+  --cream-200: #DBC8B1;
+  --ink: #2E2B27;
+  --black: #15130F;
+
+  /* accent */
+  --wine: #6B2B3A;
+  --navy: #22335C;
+  --navy-hover: #1A2848;
+  --rust: #C4622D;
+
+  /* dark stacked-card backgrounds (How I Build) */
+  --card-core: #15130F;
+  --card-data: #241E17;
+  --card-you: #0C1424;
+  --card-better: #1B1D20;
+  --on-dark: #F2EBDD;
+  --on-dark-muted: #8A8578;
+
+  /* semantic aliases */
+  --surface-page: var(--cream-100);
+  --surface-page-mobile: var(--cream-200);
+  --surface-nav: var(--black);
+  --text-body: var(--ink);
+  --text-on-dark: var(--on-dark);
+  --text-on-nav: var(--cream-50);
+  --link: var(--navy);
+  --link-hover: var(--rust);
+  --accent-word: var(--wine);
+  --cta-bg: var(--navy);
+  --cta-bg-hover: var(--navy-hover);
+  --cta-text: var(--cream-50);
+  --selection-bg: var(--navy);
+  --selection-text: var(--cream-50);
+}

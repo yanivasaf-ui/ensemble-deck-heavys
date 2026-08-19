@@ -1,0 +1,24 @@
+@import url('https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap');
+
+:root {
+  --font-sans: "Switzer", "PP Neue Montreal", sans-serif;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  --tracking-tight: -0.02em;
+  --tracking-tighter: -0.035em;
+  --tracking-tightest: -0.05em;
+  --tracking-wide: 0.1em;
+
+  /* fluid type scale, desktop viewport */
+  --text-display-name: clamp(150px, 22vw, 400px);   /* "Asaf" */
+  --text-display-hero: clamp(54px, 6.5vw, 132px);   /* hero H1 */
+  --text-display-section: clamp(38px, 4.5vw, 90px); /* section H2s */
+  --text-heading-card: clamp(48px, 4.2vw, 80px);    /* stacked-card titles */
+  --text-cta: clamp(40px, 4.6vw, 88px);             /* "Talk to me." */
+  --text-body-lg: 30px;
+  --text-body-md: 20px;
+  --text-nav-label: 12.5px;
+}

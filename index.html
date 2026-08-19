@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/tokens/effects.css">
+  <link rel="stylesheet" href="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/styles.css">
+  <script src="_ds/asaf-yaniv-design-system-6e4130db-61ee-4397-8272-cb653c74cf9c/_ds_bundle.js"></script>
+  <style>
+    body { margin: 0; background: #15130F; }
+    a { color: #22335C; text-decoration: none; }
+    a:hover { color: #C4622D; }
+    :root { --type-hero: 132px; --type-title: 96px; --type-body: 36px; --type-small: 26px; --pad-x: 120px; --pad-y: 100px; }
+    @keyframes word-reveal { from { clip-path: inset(0 0 100% 0); transform: translateY(36px); } to { clip-path: inset(0 0 -20% 0); transform: translateY(0); } }
+    .word-reveal span { display: inline-block; }
+    [data-deck-active] .word-reveal span { animation: word-reveal 1.1s cubic-bezier(0.16,1,0.3,1) both; }
+    .word-reveal .l2 { animation-delay: 0.14s; }
+    .word-reveal .l3 { animation-delay: 0.28s; }
+    .word-reveal .l4 { animation-delay: 0.42s; }
+    @keyframes block-drop { 0% { transform: translateY(-300px) scale(1.04); opacity: 0; } 38% { opacity: 1; } 58% { transform: translateY(18px) scale(0.985); } 76% { transform: translateY(-9px) scale(1.006); } 90% { transform: translateY(4px) scale(0.998); } 100% { transform: translateY(0) scale(1); opacity: 1; } }
+    @keyframes shadow-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes dept-in { from { opacity: 0; transform: translateY(26px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes info-reveal { from { clip-path: inset(0 0 100% 0); transform: translateY(24px); opacity: 0; } to { clip-path: inset(0 0 -20% 0); transform: translateY(0); opacity: 1; } }
+    .grid-reveal > div { opacity: 0; }
+    [data-deck-active] .grid-reveal > div { animation: info-reveal 1s cubic-bezier(0.16,1,0.3,1) both; }
+    [data-deck-active] .grid-reveal > div:nth-child(1) { animation-delay: 0.45s; }
+    [data-deck-active] .grid-reveal > div:nth-child(2) { animation-delay: 0.62s; }
+    [data-deck-active] .grid-reveal > div:nth-child(3) { animation-delay: 0.79s; }
+    [data-deck-active] .grid-reveal > div:nth-child(4) { animation-delay: 0.96s; }
+  </style>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%" data-uneditable="">
+  <section data-label="Title" data-speaker-notes="The line from the site: you're already using AI, but not at the level you could be. Sets up the whole conversation." style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden;">
+    <img src="uploads/magnific_keep-all-the-characters-t_ksgW3vT16B.png" alt="Three textile characters with headphones on a sofa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); display: flex; align-items: baseline; gap: 14px;">
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 48px; width: auto; display: block;">
+    </div>
+    <div style="position: absolute; left: var(--pad-x); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 0;">
+      <h1 class="word-reveal" style="margin: 0; font-size: 104px; line-height: 1.02; font-weight: 600; letter-spacing: -0.05em; text-wrap: balance;">
+        <span class="l1">You're better</span><br>
+        <span class="l2">with <span style="color: #6B2B3A;">AI</span>.</span><br>
+        <span class="l3">Just not as good</span><br>
+        <span class="l4">as you could be.</span>
+      </h1>
+    </div>
+  </section>
+  <section data-label="1 · The problem" data-speaker-notes="AI is already in the company — but scattered. Different contexts, no shared learning, can't work together. That's the case for a system." style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden;">
+    <img src="uploads/magnific_create-a-highresolution-w_Kj5sIaUkqp.png" alt="A weary textile character holding two blocks that can't fit together" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 82% center;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <span style="font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #6B2B3A;">1 · The problem</span>
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+    </div>
+    <div style="position: absolute; left: var(--pad-x); width: 46%; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 52px;">
+      <h2 class="word-reveal" style="margin: 0; font-size: 92px; line-height: 1.02; font-weight: 600; letter-spacing: -0.045em;">
+        <span class="l1">AI is already</span><br>
+        <span class="l1">in the company.</span>
+      </h2>
+      <p class="word-reveal" style="margin: 0; font-size: 40px; line-height: 1.35; font-weight: 500; letter-spacing: -0.02em;">
+        <span class="l2">Marketing uses ChatGPT.</span><br>
+        <span class="l2">Ops built a few things on Claude.</span><br>
+        <span class="l2">There's an agent on HubSpot only one person knows about.</span>
+      </p>
+      <p class="word-reveal" style="margin: 0; font-size: 30px; line-height: 1.5; font-weight: 400; color: #2E2B27; opacity: 0.62; max-width: 640px;">
+        <i><span class="l3">Each one starts with a different context.</span><br>
+        <span class="l3">What you fix for one doesn't teach the other.</span><br>
+        <span class="l3">And none of them can work together.</span></i>
+      </p>
+      <p class="word-reveal" style="margin: 72px 0 0; font-size: 50px; line-height: 1.15; font-weight: 600; letter-spacing: -0.035em; color: #6B2B3A;"><span class="l4">This is why you need a system.</span></p>
+    </div>
+  </section>
+  <section data-label="2 · The system" data-speaker-notes="Built live, click by click. First layer: Core — who the company is. Second click: Data — what's happening right now: CRM, product and revenue, ad accounts, calls and notes. Third click: Memory — corrections, what worked, decisions and why. The layer that compounds. Fourth click: the stack moves to the center and the departments appear around it — one system, every team plugged in. Fifth click: the stack fades and the teams line up. Then one click per team — Marketing, Sales, Support, Operations, Leadership — showing only that team's examples, one at a time." onClick="{{ addSystemLayer }}" data-click-owned="true" style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden; cursor: pointer;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <span style="font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #6B2B3A;">2 · The system</span>
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+    </div>
+    <sc-if value="{{ canGoBack }}" hint-placeholder-val="{{ false }}">
+      <button onClick="{{ removeSystemLayer }}" style="position: absolute; left: var(--pad-x); bottom: 72px; background: none; border: none; padding: 0; cursor: pointer; font-family: inherit; font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; opacity: 0.4;" style-hover="opacity: 1; color: #6B2B3A;">&#8249; back</button>
+    </sc-if>
+    <div style="position: absolute; left: var(--pad-x); width: 600px; top: 42%; transform: translateY(-50%); display: flex; flex-direction: column;">
+      <sc-if value="{{ showCoreText }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 18px; animation: info-reveal 0.9s cubic-bezier(0.16,1,0.3,1) both;">
+          <p style="margin: 0 0 6px; font-size: 60px; line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; color: #6B2B3A;">The Core</p>
+          <p style="margin: 6px 0 0; font-size: 32px; line-height: 1.5; font-weight: 400; width: 540px; height: 239px">
+            <span>What you sell.<br>who you sell it to.</span><br>
+            <span>How you talk.</span><br>
+            <span>How you look.</span><br>
+            <span>Your DNA.</span></p>
+        </div>
+      </sc-if>
+      <sc-if value="{{ showDataText }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 18px; animation: info-reveal 0.9s cubic-bezier(0.16,1,0.3,1) both;">
+          <p style="margin: 0 0 6px; font-size: 60px; line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; color: #6B2B3A;">The Data</p>
+          <p style="margin: 6px 0 0; font-size: 32px; line-height: 1.5; font-weight: 400; white-space: nowrap;">
+            <span>CRM and pipeline.</span><br>
+            <span>Product and revenue data.</span><br>
+            <span>Ad accounts and campaign performance.</span><br>
+            <span>Calls, transcripts, and notes.</span></p>
+        </div>
+      </sc-if>
+      <sc-if value="{{ showMemoryText }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 18px; animation: info-reveal 0.9s cubic-bezier(0.16,1,0.3,1) both;">
+          <p style="margin: 0 0 6px; font-size: 60px; line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; color: #6B2B3A;">The Memory</p>
+          <p style="margin: 6px 0 0; font-size: 32px; line-height: 1.5; font-weight: 400; white-space: nowrap;">
+            <span>Every correction anyone makes.</span><br>
+            <span>Which angles worked and which died.</span><br>
+            <span>Decisions, and why they were made.</span></p>
+          <p style="margin: 18px 0 0; font-size: 32px; line-height: 1.4; font-weight: 600; letter-spacing: -0.02em; color: #6B2B3A;">This is the layer that compounds.</p>
+        </div>
+      </sc-if>
+    </div>
+    <div style="position: absolute; right: 160px; bottom: 200px; width: 860px; display: flex; flex-direction: column-reverse; align-items: center; gap: 22px; transition: transform 1.1s cubic-bezier(0.16,1,0.3,1), opacity 0.9s ease; transform: {{ stackTransform }}; opacity: {{ stackOpacity }};">
+      <sc-if value="{{ hasCore }}" hint-placeholder-val="{{ false }}">
+        <div style="position: absolute; bottom: -46px; left: 50%; transform: translateX(-50%); width: 940px; height: 90px; background: radial-gradient(ellipse at center, rgba(21,19,15,0.18), rgba(21,19,15,0) 65%); animation: shadow-in 1.5s ease both;"></div>
+      </sc-if>
+      <sc-if value="{{ hasCore }}" hint-placeholder-val="{{ false }}">
+        <div style="width: 860px; height: 190px; background: #7B4A6E; border-radius: 28px; display: flex; justify-content: center; gap: 28px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.12), 0 18px 44px rgba(21,19,15,0.18); animation: block-drop 1.35s cubic-bezier(0.3,0.7,0.4,1) both; align-items: center;">
+          <span style="font-size: 52px; font-weight: 600; letter-spacing: -0.03em; color: #F2EBDD;">Core</span>
+          <span style="font-size: 34px; font-weight: 400; letter-spacing: -0.01em; color: #F2EBDD; opacity: 0.65;">Who the company is.</span>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasData }}" hint-placeholder-val="{{ false }}">
+        <div style="width: 860px; height: 190px; background: #D9A03F; border-radius: 28px; display: flex; align-items: center; justify-content: center; gap: 28px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.2), 0 18px 44px rgba(21,19,15,0.18); animation: block-drop 1.35s cubic-bezier(0.3,0.7,0.4,1) both;">
+          <span style="font-size: 52px; font-weight: 600; letter-spacing: -0.03em; color: #2E2B27;">Data</span>
+          <span style="font-size: 34px; font-weight: 400; letter-spacing: -0.01em; color: #2E2B27; opacity: 0.65;">What's happening right now.</span>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasMemory }}" hint-placeholder-val="{{ false }}">
+        <div style="width: 860px; height: 190px; background: #5B84A8; border-radius: 28px; display: flex; align-items: center; justify-content: center; gap: 28px; box-shadow: inset 0 2px 0 rgba(255,255,255,0.14), 0 18px 44px rgba(21,19,15,0.18); animation: block-drop 1.35s cubic-bezier(0.3,0.7,0.4,1) both;">
+          <span style="font-size: 52px; font-weight: 600; letter-spacing: -0.03em; color: #F2EBDD;">Memory</span>
+          <span style="font-size: 34px; font-weight: 400; letter-spacing: -0.01em; color: #F2EBDD; opacity: 0.65;">What the system has learned.</span>
+        </div>
+      </sc-if>
+    </div>
+    <sc-if value="{{ hasDepts }}" hint-placeholder-val="{{ false }}">
+      <div style="position: absolute; inset: 0; pointer-events: none;">
+        <div style="position: absolute; left: {{ pos.m.x }}px; top: {{ pos.m.y }}px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; transition: left 1.1s cubic-bezier(0.16,1,0.3,1), top 1.1s cubic-bezier(0.16,1,0.3,1);">
+          <span style="display: inline-block; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; background: #F1EAE0; border: 2px solid rgba(46,43,39,0.25); border-radius: 999px; padding: 20px 44px; box-shadow: 0 10px 26px rgba(21,19,15,0.1); animation: dept-in 0.8s cubic-bezier(0.16,1,0.3,1) 0.5s both;">Marketing</span>
+          <sc-if value="{{ listM }}" hint-placeholder-val="{{ false }}">
+            <div style="width: 330px; margin-top: 40px; display: flex; flex-direction: column; gap: 22px; text-align: left; animation: dept-in 0.7s cubic-bezier(0.16,1,0.3,1) 1.15s both;">
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Segment and funnel analysis across your data platforms</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Ads and performance analysis (fatigue, rotation, budget shifts)</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Social listening and competitor tracking</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Review analysis</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Creative briefs drawn from everything above</p>
+            </div>
+          </sc-if>
+        </div>
+        <div style="position: absolute; left: {{ pos.s.x }}px; top: {{ pos.s.y }}px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; transition: left 1.1s cubic-bezier(0.16,1,0.3,1), top 1.1s cubic-bezier(0.16,1,0.3,1);">
+          <span style="display: inline-block; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; background: #F1EAE0; border: 2px solid rgba(46,43,39,0.25); border-radius: 999px; padding: 20px 44px; box-shadow: 0 10px 26px rgba(21,19,15,0.1); animation: dept-in 0.8s cubic-bezier(0.16,1,0.3,1) 0.65s both;">Sales</span>
+          <sc-if value="{{ listS }}" hint-placeholder-val="{{ false }}">
+            <div style="width: 330px; margin-top: 40px; display: flex; flex-direction: column; gap: 22px; text-align: left; animation: dept-in 0.7s cubic-bezier(0.16,1,0.3,1) 0.05s both;">
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Call prep with company intel and CRM history</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Lead scoring and prioritization</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Alerts on deals that went quiet</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>ICP research and enrichment</p>
+            </div>
+          </sc-if>
+        </div>
+        <div style="position: absolute; left: {{ pos.u.x }}px; top: {{ pos.u.y }}px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; transition: left 1.1s cubic-bezier(0.16,1,0.3,1), top 1.1s cubic-bezier(0.16,1,0.3,1);">
+          <span style="display: inline-block; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; background: #F1EAE0; border: 2px solid rgba(46,43,39,0.25); border-radius: 999px; padding: 20px 44px; box-shadow: 0 10px 26px rgba(21,19,15,0.1); animation: dept-in 0.8s cubic-bezier(0.16,1,0.3,1) 0.8s both;">Support</span>
+          <sc-if value="{{ listU }}" hint-placeholder-val="{{ false }}">
+            <div style="width: 330px; margin-top: 40px; display: flex; flex-direction: column; gap: 22px; text-align: left; animation: dept-in 0.7s cubic-bezier(0.16,1,0.3,1) 0.05s both;">
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Agent that responds to customers directly</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Bug write-ups, routed to the right person</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Alerts when the same complaint repeats</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Recurring questions flagged for marketing</p>
+            </div>
+          </sc-if>
+        </div>
+        <div style="position: absolute; left: {{ pos.o.x }}px; top: {{ pos.o.y }}px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; transition: left 1.1s cubic-bezier(0.16,1,0.3,1), top 1.1s cubic-bezier(0.16,1,0.3,1);">
+          <span style="display: inline-block; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; background: #F1EAE0; border: 2px solid rgba(46,43,39,0.25); border-radius: 999px; padding: 20px 44px; box-shadow: 0 10px 26px rgba(21,19,15,0.1); animation: dept-in 0.8s cubic-bezier(0.16,1,0.3,1) 0.95s both;">Operations</span>
+          <sc-if value="{{ listO }}" hint-placeholder-val="{{ false }}">
+            <div style="width: 330px; margin-top: 40px; display: flex; flex-direction: column; gap: 22px; text-align: left; animation: dept-in 0.7s cubic-bezier(0.16,1,0.3,1) 0.05s both;">
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Logistics and supply tracking</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Invoices, payments, and what's overdue</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Contract review with risk flagged</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Vendor and tool spend in one place</p>
+            </div>
+          </sc-if>
+        </div>
+        <div style="position: absolute; left: {{ pos.l.x }}px; top: {{ pos.l.y }}px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; transition: left 1.1s cubic-bezier(0.16,1,0.3,1), top 1.1s cubic-bezier(0.16,1,0.3,1);">
+          <span style="display: inline-block; font-size: 36px; font-weight: 500; letter-spacing: -0.02em; color: #2E2B27; background: #F1EAE0; border: 2px solid rgba(46,43,39,0.25); border-radius: 999px; padding: 20px 44px; box-shadow: 0 10px 26px rgba(21,19,15,0.1); animation: dept-in 0.8s cubic-bezier(0.16,1,0.3,1) 1.1s both;">Leadership</span>
+          <sc-if value="{{ listL }}" hint-placeholder-val="{{ false }}">
+            <div style="width: 330px; margin-top: 40px; display: flex; flex-direction: column; gap: 22px; text-align: left; animation: dept-in 0.7s cubic-bezier(0.16,1,0.3,1) 0.05s both;">
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Meeting prep with the history on everyone in the room</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Meetings turned into decisions, owners, and dates</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>KPIs tracked across every department</p>
+              <p style="margin: 0; font-size: 26px; line-height: 1.35; font-weight: 400; color: #2E2B27; padding-left: 26px; text-indent: -26px;"><span style="color: #6B2B3A;">&#8226;&#160;&#160;</span>Board decks and investor updates built from live numbers</p>
+            </div>
+          </sc-if>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+  <section data-label="3 · Before you ask" data-speaker-notes="The objections, answered before they're raised: permissions per department, cost-efficient model routing, hard guardrails with earned autonomy, and no lock-in to any one model." style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden;">
+    <img src="uploads/magnific_this-is-great-take-the-ch_rl1UTvVxtc.jpg" alt="A textile character gesturing toward the answers" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <span style="font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #6B2B3A;">3 · Before you ask</span>
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+    </div>
+    <div style="position: absolute; left: 880px; right: var(--pad-x); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 56px;">
+      <h2 class="word-reveal" style="margin: 0; font-size: 84px; line-height: 1.02; font-weight: 600; letter-spacing: -0.045em;"><span class="l1">Before you ask.</span></h2>
+      <div class="grid-reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 52px 56px;">
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <p style="margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.025em; color: #6B2B3A;">Permissions</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.45; font-weight: 400;">Each department sees only its own. Nothing else exists in their environment to open.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <p style="margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.025em; color: #6B2B3A;">Cost efficiency</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.45; font-weight: 400;">Every task runs on the model that fits it. Cheap models for routine work, expensive ones only where the thinking matters.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <p style="margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.025em; color: #6B2B3A;">Guardrails</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.45; font-weight: 400;">You set the hard don'ts. Everything else needs approval, until you trust it enough to let it run on its own.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <p style="margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.025em; color: #6B2B3A;">Model agnostic</p>
+          <p style="margin: 0; font-size: 24px; line-height: 1.45; font-weight: 400;">Core, data, and memory are yours, not the model's. Switch models any time and the system keeps everything it's learned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section data-label="4 · About" data-speaker-notes="Who I am: Mayumana, Kaltura, Artlist, NYU Digital Media. The odd combination — engineering mindset plus creative — is exactly what AI work needs now." style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <span style="font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #6B2B3A;">4 · About</span>
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+    </div>
+
+    <div style="position: absolute; right: var(--pad-x); width: 700px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 44px;">
+      <div class="grid-reveal" style="display: flex; flex-direction: column; gap: 30px;">
+        <div><p style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 400;">I started performing around the world with Mayumana. Then I moved into tech, joining Kaltura and later Artlist, where I built and led creative and operations teams.</p></div>
+        <div><p style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 400;">I studied Digital Media at NYU's School of Engineering. It wasn't the obvious choice. I spent years explaining it.</p></div>
+        <div><p style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 400;">Then AI came along. Creating anything real now takes an engineering mindset. Creative is what makes it stand out.</p></div>
+        <div><p style="margin: 0; font-size: 32px; line-height: 1.4; font-weight: 600; letter-spacing: -0.02em; color: #6B2B3A;">That's what I do now.</p></div>
+      </div>
+    </div>
+    <div style="position: absolute; left: -40px; top: 56%; transform: translateY(-50%); width: 1180px;">
+      <h2 class="word-reveal" style="position: absolute; left: 0; right: 0; top: -60px; margin: 0; z-index: 1; font-size: 110px; line-height: 1; font-weight: 600; letter-spacing: -0.045em; text-align: center;"><span class="l1">Hi, I'm <span style="color: #6B2B3A;">Asaf</span>.</span></h2>
+      <div style="position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); width: 860px; height: 80px; background: radial-gradient(ellipse at center, rgba(21,19,15,0.2), rgba(21,19,15,0) 65%);"></div>
+      <img src="assets/asaf-cutout-clean.png" alt="Asaf on a sofa with three textile characters" style="display: block; width: 100%; height: auto;">
+    </div>
+  </section>
+  <section data-label="6 · Proof" data-speaker-notes="The kicker: this very presentation was made by the system — strategist, copywriter, designer, operations lead, all agents on shared context and memory. I only stepped in for real decisions." style="font-family: var(--font-sans, Switzer, sans-serif); background: #EFE6D8; color: #2E2B27; overflow: hidden;">
+    <img src="assets/proof-scene.png" alt="Textile characters working together at a computer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <span style="font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: #6B2B3A;">6 · Proof</span>
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+    </div>
+    <div style="position: absolute; left: var(--pad-x); width: 700px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 48px;">
+      <h2 class="word-reveal" style="margin: 0; font-size: 76px; line-height: 1.08; font-weight: 600; letter-spacing: -0.04em;">
+        <span class="l1" style="color: #6B2B3A;">By the way,</span><br>
+        <span class="l2" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">this presentation moved</span><br>
+        <span class="l2" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">from a strategist</span><br>
+        <span class="l2" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">to a copywriter</span><br>
+        <span class="l2" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">to a designer,</span><br>
+        <span class="l3" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">with the operation lead</span><br>
+        <span class="l3" style="font-size: 44px; font-weight: 500; letter-spacing: -0.025em;">overseeing the whole thing.</span>
+      </h2>
+      <p class="word-reveal" style="margin: 0; font-size: 32px; line-height: 1.5; font-weight: 400; max-width: 620px;">
+        <span class="l4">They're all agents working from the same context and memory. I stepped in when something needed an actual decision.</span>
+      </p>
+    </div>
+  </section>
+  <section data-label="7 · The choice" data-speaker-notes="Close on the choice: red pill or blue pill. Let the image do the work, then the ask." style="font-family: var(--font-sans, Switzer, sans-serif); background: #FDFDFD; color: #2E2B27; overflow: hidden;">
+    <img src="uploads/magnific_make-the-character-stand-_EbKPtDiuuO.png" alt="A textile character in a leather coat offering a red pill and a blue pill" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center;">
+    <div style="position: absolute; top: 72px; left: var(--pad-x); right: var(--pad-x); display: flex; justify-content: space-between; align-items: baseline;">
+      <img src="assets/ensemble-lockup.png" alt="ensemble" style="height: 40px; width: auto; display: block;">
+      <span></span>
+    </div>
+    <div style="position: absolute; left: var(--pad-x); width: 760px; top: 50%; transform: translateY(-50%);">
+      <h2 class="word-reveal" style="margin: 0; font-size: 100px; line-height: 1.05; font-weight: 600; letter-spacing: -0.045em; text-wrap: balance;">
+        <span class="l1">Are you ready</span><br>
+        <span class="l2">to take</span><br>
+        <span class="l3">the <span style="color: #6B2B3A;">red pill</span>?</span>
+      </h2>
+    </div>
+  </section>
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { sys: 1 };
+  componentDidMount() {
+    const MAX = 9;
+    this._sysKeys = (e) => {
+      const sec = document.querySelector('section[data-label="2 \u00b7 The system"]');
+      if (!sec || !sec.hasAttribute('data-deck-active')) return;
+      const t = e.target;
+      if (t && t.closest && t.closest('input, textarea, [contenteditable="true"]')) return;
+      const fwd = e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ' || e.key === 'Spacebar' || e.key === 'ArrowDown';
+      const back = e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'ArrowUp';
+      if (fwd && this.state.sys < MAX) {
+        e.preventDefault(); e.stopPropagation();
+        this.setState((s) => ({ sys: s.sys + 1 }));
+      } else if (back && this.state.sys > 1) {
+        e.preventDefault(); e.stopPropagation();
+        this.setState((s) => ({ sys: s.sys - 1 }));
+      } // at the ends the key falls through to the deck and changes slides
+    };
+    window.addEventListener('keydown', this._sysKeys, true);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this._sysKeys, true); }
+  renderVals() {
+    const max = 9; // Core, Data, Memory, Departments, then one team list per click
+    const sys = this.state.sys;
+    const lined = sys >= 5;
+    return {
+      hasCore: sys >= 1,
+      hasData: sys >= 2,
+      hasMemory: sys >= 3,
+      hasDepts: sys >= 4,
+      listM: sys === 5,
+      listS: sys === 6,
+      listU: sys === 7,
+      listO: sys === 8,
+      listL: sys === 9,
+      stackTransform: lined ? 'translate(-370px, 24px) scale(0.92)' : sys >= 4 ? 'translate(-370px, 24px)' : 'none',
+      stackOpacity: lined ? 0 : 1,
+      pos: lined
+        ? { m: { x: 250, y: 160 }, s: { x: 605, y: 160 }, u: { x: 960, y: 160 }, o: { x: 1315, y: 160 }, l: { x: 1670, y: 160 } }
+        : { m: { x: 300, y: 320 }, s: { x: 1620, y: 320 }, u: { x: 300, y: 690 }, o: { x: 1620, y: 690 }, l: { x: 960, y: 128 } },
+      showCoreText: this.state.sys === 1,
+      showDataText: this.state.sys === 2,
+      showMemoryText: this.state.sys === 3,
+      addSystemLayer: (e) => {
+        // Click anywhere on the slide always advances one layer. Going
+        // back is the explicit "< back" button only (removeSystemLayer),
+        // not a click-position split. At the last layer, hand off to the
+        // deck's own next() directly rather than relying on the click
+        // falling through natively — this framework's stopPropagation
+        // doesn't reliably stop deck-stage's own click listener from also
+        // firing on the same event.
+        e.stopPropagation();
+        if (this.state.sys < max) {
+          this.setState((s) => ({ sys: s.sys + 1 }));
+        } else {
+          const stage = document.querySelector('deck-stage');
+          if (stage && typeof stage.next === 'function') stage.next();
+        }
+      },
+      removeSystemLayer: (e) => { e.stopPropagation(); this.setState((s) => ({ sys: Math.max(s.sys - 1, 1) })); },
+      canGoBack: this.state.sys > 1,
+    };
+  }
+}
+</script>
+</body>
+</html>

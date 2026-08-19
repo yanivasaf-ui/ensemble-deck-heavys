@@ -1,0 +1,15 @@
+:root {
+  --space-1: 12px;
+  --space-2: 18px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 56px;
+  --space-7: 72px;
+  --space-8: 96px;
+  --space-9: 120px;
+  --space-10: 160px;
+
+  --section-pad-y: clamp(72px, 10vh, 140px);
+  --section-pad-y-lg: clamp(96px, 13vh, 180px);
+}

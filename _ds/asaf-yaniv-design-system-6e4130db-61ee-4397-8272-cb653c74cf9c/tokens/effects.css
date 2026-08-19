@@ -1,0 +1,14 @@
+:root {
+  --radius-pill: 999px;
+  --radius-lg: 40px;
+  --radius-md: 28px;
+  --radius-sm: 20px;
+
+  --shadow-nav: 0 6px 30px rgba(21, 19, 15, 0.28);
+  --shadow-cta: 0 4px 28px rgba(34, 51, 92, 0.22);
+  --shadow-play: 0 3px 20px rgba(46, 43, 39, 0.18);
+  --shadow-ground: 0 0 0 rgba(0,0,0,0); /* see ground-shadow specimen for the real radial version */
+
+  --blur-seam: 16px;
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+}
